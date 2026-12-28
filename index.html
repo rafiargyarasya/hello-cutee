@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>HELLO CUTE</title>
+</head>
+<body>
+    <h1 id="pesan">Halo, Cute! 👋</h1>
+
+    <script>
+        const pesan = [
+            "Halo, Cute! 👋",
+            "Semangat hari ini!",
+            "Senyum dulu, Senyummu bagus! ⛽",
+            "Ngeselin tapi gpp! 🔥"
+        ];
+
+        let i = 0;
+
+        setInterval(() => {
+            document.getElementById("pesan").textContent = pesan[i];
+            i = (i + 1) % pesan.length;
+        }, 2000);
+    </script>
+</body>
+</html>
